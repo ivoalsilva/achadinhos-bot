@@ -1,0 +1,40 @@
+name: Postar ofertas
+
+on:
+  schedule:
+    # Roda 2x por hora (minutos 7 e 37). O script decide se é hora de postar.
+    - cron: '7,37 * * * *'
+  workflow_dispatch: # permite rodar na mão pelo botão "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar-ofertas
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rodar bot
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+          HORARIOS: ${{ vars.HORARIOS }}
+        run: node post.js
+
+      - name: Salvar fila
+        run: |
+          git config user.name "achadinhos-bot"
+          git config user.email "achadinhos-bot@users.noreply.github.com"
+          if ! git diff --quiet fila.json; then
+            git add fila.json
+            git commit -m "atualiza fila"
+            git pull --rebase
+            git push
+          fi
