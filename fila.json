@@ -7,6 +7,46 @@
       "link": "https://meli.la/2Cq4Jhv",
       "desconto": 20,
       "adicionadoEm": "2026-12-11T18:55:05.996Z"
+    },
+    {
+      "titulo": "Kit 3 Escorredores Inox para Arroz, Macarrão e Alimentos",
+      "preco": 54.9,
+      "antigo": 89.9,
+      "link": "https://meli.la/1GRMNhy",
+      "desconto": 39,
+      "adicionadoEm": "2026-12-11T20:33:06.605Z"
+    },
+    {
+      "titulo": "Tábua de Corte Dupla Face em Aço Inox 304 com Pedra de Afiar, Antimofo e Antideslizante VEIBOT",
+      "preco": 47.53,
+      "antigo": 78.99,
+      "link": "https://meli.la/2YLNzm8",
+      "desconto": 40,
+      "adicionadoEm": "2026-12-11T20:33:07.065Z"
+    },
+    {
+      "titulo": "Dispenser de Detergente 3 em 1 com Porta Esponja Organizador de Pia em Aço Inox",
+      "preco": 36.77,
+      "antigo": 69.9,
+      "link": "https://meli.la/2rAZxe3",
+      "desconto": 47,
+      "adicionadoEm": "2026-12-11T20:33:07.319Z"
+    },
+    {
+      "titulo": "Faqueiro Tramontina Búzios em Aço Inox 24 Peças",
+      "preco": 68.99,
+      "antigo": 129.99,
+      "link": "https://meli.la/2L3iw64",
+      "desconto": 47,
+      "adicionadoEm": "2026-12-11T20:33:07.552Z"
+    },
+    {
+      "titulo": "Armário de Cozinha Completa 8 Portas com Detalhe em Vidro, Balcão com Gaveta e Aéreo Ripado 3D OFF White Vitoria",
+      "preco": 318.99,
+      "antigo": 699.9,
+      "link": "https://meli.la/28NkvVW",
+      "desconto": 54,
+      "adicionadoEm": "2026-12-11T20:33:07.831Z"
     }
   ],
   "historico": [
@@ -16,7 +56,7 @@
   "slotsPostados": [
     "2026-12-11 16:00"
   ],
-  "lastUpdateId": 558391340,
+  "lastUpdateId": 558391345,
   "heartbeat": "2026-12-11",
   "ultimoSlot": "2026-12-11 16:00"
 }
