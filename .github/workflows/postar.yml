@@ -3,7 +3,7 @@ name: Postar ofertas
 on:
   schedule:
     # Roda 2x por hora (minutos 7 e 37). O script decide se é hora de postar.
-    - cron: '7,37 * * * *'
+    - cron: "*/15 * * * *"
   workflow_dispatch: # permite rodar na mão pelo botão "Run workflow"
 
 permissions:
