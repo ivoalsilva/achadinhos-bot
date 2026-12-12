@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Dispenser de Detergente 3 em 1 com Porta Esponja Organizador de Pia em Aço Inox",
-      "preco": 36.77,
-      "antigo": 69.9,
-      "link": "https://meli.la/2rAZxe3",
-      "desconto": 47,
-      "adicionadoEm": "2026-12-11T20:33:07.319Z"
-    },
-    {
       "titulo": "Faqueiro Tramontina Búzios em Aço Inox 24 Peças",
       "preco": 68.99,
       "antigo": 129.99,
@@ -30,13 +22,15 @@
     "https://meli.la/2jeatLh",
     "https://meli.la/2Cq4Jhv",
     "https://meli.la/1GRMNhy",
-    "https://meli.la/2YLNzm8"
+    "https://meli.la/2YLNzm8",
+    "https://meli.la/2rAZxe3"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
     "2026-12-12 12:00",
     "2026-12-12 14:00",
-    "2026-12-12 18:00"
+    "2026-12-12 18:00",
+    "2026-12-12 20:00"
   ],
   "lastUpdateId": 558391346,
   "heartbeat": "2026-12-12",
