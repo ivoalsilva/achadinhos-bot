@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Kit 3 Escorredores Inox para Arroz, Macarrão e Alimentos",
-      "preco": 54.9,
-      "antigo": 89.9,
-      "link": "https://meli.la/1GRMNhy",
-      "desconto": 39,
-      "adicionadoEm": "2026-12-11T20:33:06.605Z"
-    },
-    {
       "titulo": "Tábua de Corte Dupla Face em Aço Inox 304 com Pedra de Afiar, Antimofo e Antideslizante VEIBOT",
       "preco": 47.53,
       "antigo": 78.99,
@@ -44,11 +36,13 @@
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
-    "https://meli.la/2Cq4Jhv"
+    "https://meli.la/2Cq4Jhv",
+    "https://meli.la/1GRMNhy"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
-    "2026-12-12 12:00"
+    "2026-12-12 12:00",
+    "2026-12-12 14:00"
   ],
   "lastUpdateId": 558391346,
   "heartbeat": "2026-12-12",
