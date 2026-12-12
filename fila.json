@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Faqueiro Inox 24 Peças Essenciale Haushop",
-      "preco": 39.9,
-      "antigo": 49.9,
-      "link": "https://meli.la/2Cq4Jhv",
-      "desconto": 20,
-      "adicionadoEm": "2026-12-11T18:55:05.996Z"
-    },
-    {
       "titulo": "Kit 3 Escorredores Inox para Arroz, Macarrão e Alimentos",
       "preco": 54.9,
       "antigo": 89.9,
@@ -51,10 +43,12 @@
   ],
   "historico": [
     "https://meli.la/1KrSrBU",
-    "https://meli.la/2jeatLh"
+    "https://meli.la/2jeatLh",
+    "https://meli.la/2Cq4Jhv"
   ],
   "slotsPostados": [
-    "2026-12-11 16:00"
+    "2026-12-11 16:00",
+    "2026-12-12 12:00"
   ],
   "lastUpdateId": 558391345,
   "heartbeat": "2026-12-12",
