@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Armário de Cozinha Completa 8 Portas com Detalhe em Vidro, Balcão com Gaveta e Aéreo Ripado 3D OFF White Vitoria",
-      "preco": 318.99,
-      "antigo": 699.9,
-      "link": "https://meli.la/28NkvVW",
-      "desconto": 54,
-      "adicionadoEm": "2026-12-11T20:33:07.831Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -16,7 +7,8 @@
     "https://meli.la/1GRMNhy",
     "https://meli.la/2YLNzm8",
     "https://meli.la/2rAZxe3",
-    "https://meli.la/2L3iw64"
+    "https://meli.la/2L3iw64",
+    "https://meli.la/28NkvVW"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -24,7 +16,8 @@
     "2026-12-12 14:00",
     "2026-12-12 18:00",
     "2026-12-12 20:00",
-    "2026-12-12 22:00"
+    "2026-12-12 22:00",
+    "2026-12-13 08:00"
   ],
   "lastUpdateId": 558391346,
   "heartbeat": "2026-12-13",
