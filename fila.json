@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Faqueiro Tramontina Búzios em Aço Inox 24 Peças",
-      "preco": 68.99,
-      "antigo": 129.99,
-      "link": "https://meli.la/2L3iw64",
-      "desconto": 47,
-      "adicionadoEm": "2026-12-11T20:33:07.552Z"
-    },
-    {
       "titulo": "Armário de Cozinha Completa 8 Portas com Detalhe em Vidro, Balcão com Gaveta e Aéreo Ripado 3D OFF White Vitoria",
       "preco": 318.99,
       "antigo": 699.9,
@@ -23,14 +15,16 @@
     "https://meli.la/2Cq4Jhv",
     "https://meli.la/1GRMNhy",
     "https://meli.la/2YLNzm8",
-    "https://meli.la/2rAZxe3"
+    "https://meli.la/2rAZxe3",
+    "https://meli.la/2L3iw64"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
     "2026-12-12 12:00",
     "2026-12-12 14:00",
     "2026-12-12 18:00",
-    "2026-12-12 20:00"
+    "2026-12-12 20:00",
+    "2026-12-12 22:00"
   ],
   "lastUpdateId": 558391346,
   "heartbeat": "2026-12-12",
