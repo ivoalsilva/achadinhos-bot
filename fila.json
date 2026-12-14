@@ -1,5 +1,22 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Purificador de Água Consul Cinza Refrigerado com Proteção Antibactéria CPB34AF",
+      "preco": 519.9,
+      "antigo": 729,
+      "link": "https://meli.la/1jRP5wG",
+      "desconto": 29,
+      "adicionadoEm": "2026-12-14T15:40:21.633Z"
+    },
+    {
+      "titulo": "Panela de Pressão Panelux Classic 4,5 Litros Alumínio Polido",
+      "preco": 58.95,
+      "antigo": 68.4,
+      "link": "https://meli.la/1jhwamY",
+      "desconto": 14,
+      "adicionadoEm": "2026-12-14T15:40:21.897Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -29,7 +46,7 @@
     "2026-12-14 10:00",
     "2026-12-14 12:00"
   ],
-  "lastUpdateId": 558391346,
+  "lastUpdateId": 558391373,
   "heartbeat": "2026-12-14",
   "ultimoSlot": "2026-12-11 16:00"
 }
