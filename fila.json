@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Kit 10 Potes 750ml com Tampa e Trava, Plástico Transparente para Mantimentos e Marmita",
-      "preco": 31.99,
-      "antigo": 55.9,
-      "link": "https://meli.la/167KANg",
-      "desconto": 43,
-      "adicionadoEm": "2026-12-14T21:10:19.759Z"
-    },
-    {
       "titulo": "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Transparente VYROX",
       "preco": 25.97,
       "antigo": 42.99,
@@ -51,7 +43,8 @@
     "https://meli.la/2L3iw64",
     "https://meli.la/28NkvVW",
     "https://meli.la/1jRP5wG",
-    "https://meli.la/1jhwamY"
+    "https://meli.la/1jhwamY",
+    "https://meli.la/167KANg"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -73,7 +66,8 @@
     "2026-12-14 12:00",
     "2026-12-14 14:00",
     "2026-12-14 16:00",
-    "2026-12-14 18:00"
+    "2026-12-14 18:00",
+    "2026-12-14 20:00"
   ],
   "lastUpdateId": 558391378,
   "heartbeat": "2026-12-14",
