@@ -1,5 +1,14 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Kit 10 Potes 750ml com Tampa e Trava, Plástico Transparente para Mantimentos e Marmita",
+      "preco": 31.99,
+      "antigo": 55.9,
+      "link": "https://meli.la/167KANg",
+      "desconto": 43,
+      "adicionadoEm": "2026-12-14T21:10:19.759Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -34,7 +43,7 @@
     "2026-12-14 16:00",
     "2026-12-14 18:00"
   ],
-  "lastUpdateId": 558391373,
+  "lastUpdateId": 558391374,
   "heartbeat": "2026-12-14",
   "ultimoSlot": "2026-12-11 16:00"
 }
