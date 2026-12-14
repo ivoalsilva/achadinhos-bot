@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Panela de Pressão Panelux Classic 4,5 Litros Alumínio Polido",
-      "preco": 58.95,
-      "antigo": 68.4,
-      "link": "https://meli.la/1jhwamY",
-      "desconto": 14,
-      "adicionadoEm": "2026-12-14T15:40:21.897Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -18,7 +9,8 @@
     "https://meli.la/2rAZxe3",
     "https://meli.la/2L3iw64",
     "https://meli.la/28NkvVW",
-    "https://meli.la/1jRP5wG"
+    "https://meli.la/1jRP5wG",
+    "https://meli.la/1jhwamY"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -38,7 +30,8 @@
     "2026-12-14 08:00",
     "2026-12-14 10:00",
     "2026-12-14 12:00",
-    "2026-12-14 14:00"
+    "2026-12-14 14:00",
+    "2026-12-14 16:00"
   ],
   "lastUpdateId": 558391373,
   "heartbeat": "2026-12-14",
