@@ -2,9 +2,8 @@ name: Postar ofertas
 
 on:
   schedule:
-    # Roda 2x por hora (minutos 7 e 37). O script decide se é hora de postar.
     - cron: "*/15 * * * *"
-  workflow_dispatch: # permite rodar na mão pelo botão "Run workflow"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,6 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Rodar bot
         env:
@@ -26,12 +27,13 @@ jobs:
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           OWNER_ID: ${{ secrets.OWNER_ID }}
           HORARIOS: ${{ vars.HORARIOS }}
+          TOLERANCIA_MIN: "120"
         run: node post.js
 
       - name: Salvar fila
         run: |
-          git config user.name "achadinhos-bot"
-          git config user.email "achadinhos-bot@users.noreply.github.com"
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
           if ! git diff --quiet fila.json; then
             git add fila.json
             git commit -m "atualiza fila"
