@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Conjunto de Panelas Caçarolas 5 Peças Antiaderente com 3 Utensílios e Tampa de Vidro (Preto)",
-      "preco": 199.9,
-      "antigo": 268.05,
-      "link": "https://meli.la/1DkpoMW",
-      "desconto": 25,
-      "adicionadoEm": "2026-12-15T18:30:26.815Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -25,7 +16,8 @@
     "https://meli.la/21Awn8K",
     "https://meli.la/22TfYS",
     "https://meli.la/1fVsfkG",
-    "https://meli.la/1wfGybG"
+    "https://meli.la/1wfGybG",
+    "https://meli.la/1DkpoMW"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -53,7 +45,8 @@
     "2026-12-15 08:00",
     "2026-12-15 10:00",
     "2026-12-15 12:00",
-    "2026-12-15 14:00"
+    "2026-12-15 14:00",
+    "2026-12-15 16:00"
   ],
   "lastUpdateId": 558391389,
   "heartbeat": "2026-12-15",
