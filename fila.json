@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Toalha de Mesa 6 Lugares Natal Retangular Luxo (estampa Natal 03)",
-      "preco": 38.9,
-      "antigo": 69.9,
-      "link": "https://meli.la/1fVsfkG",
-      "desconto": 44,
-      "adicionadoEm": "2026-12-14T21:30:30.719Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -23,7 +14,8 @@
     "https://meli.la/167KANg",
     "https://meli.la/2B15oz2",
     "https://meli.la/21Awn8K",
-    "https://meli.la/22TfYS"
+    "https://meli.la/22TfYS",
+    "https://meli.la/1fVsfkG"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -49,7 +41,8 @@
     "2026-12-14 20:00",
     "2026-12-14 22:00",
     "2026-12-15 08:00",
-    "2026-12-15 10:00"
+    "2026-12-15 10:00",
+    "2026-12-15 12:00"
   ],
   "lastUpdateId": 558391378,
   "heartbeat": "2026-12-15",
