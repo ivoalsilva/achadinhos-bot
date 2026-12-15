@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Frigideira Cerâmica Antiaderente 24cm Luxena Indução e Gás, Cabo Ergonômico (Preta)",
-      "preco": 57.9,
-      "antigo": 149.9,
-      "link": "https://meli.la/22TfYS",
-      "desconto": 61,
-      "adicionadoEm": "2026-12-14T21:30:30.154Z"
-    },
-    {
       "titulo": "Toalha de Mesa 6 Lugares Natal Retangular Luxo (estampa Natal 03)",
       "preco": 38.9,
       "antigo": 69.9,
@@ -30,7 +22,8 @@
     "https://meli.la/1jhwamY",
     "https://meli.la/167KANg",
     "https://meli.la/2B15oz2",
-    "https://meli.la/21Awn8K"
+    "https://meli.la/21Awn8K",
+    "https://meli.la/22TfYS"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -55,7 +48,8 @@
     "2026-12-14 18:00",
     "2026-12-14 20:00",
     "2026-12-14 22:00",
-    "2026-12-15 08:00"
+    "2026-12-15 08:00",
+    "2026-12-15 10:00"
   ],
   "lastUpdateId": 558391378,
   "heartbeat": "2026-12-15",
