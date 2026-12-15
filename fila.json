@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Transparente VYROX",
-      "preco": 25.97,
-      "antigo": 42.99,
-      "link": "https://meli.la/2B15oz2",
-      "desconto": 40,
-      "adicionadoEm": "2026-12-14T21:20:27.940Z"
-    },
-    {
       "titulo": "Mesa de Jantar MDF 4 Lugares Retangular Moderna Blue Moby (só a mesa, cadeiras não inclusas)",
       "preco": 295,
       "antigo": 499,
@@ -44,7 +36,8 @@
     "https://meli.la/28NkvVW",
     "https://meli.la/1jRP5wG",
     "https://meli.la/1jhwamY",
-    "https://meli.la/167KANg"
+    "https://meli.la/167KANg",
+    "https://meli.la/2B15oz2"
   ],
   "slotsPostados": [
     "2026-12-11 16:00",
@@ -67,7 +60,8 @@
     "2026-12-14 14:00",
     "2026-12-14 16:00",
     "2026-12-14 18:00",
-    "2026-12-14 20:00"
+    "2026-12-14 20:00",
+    "2026-12-14 22:00"
   ],
   "lastUpdateId": 558391378,
   "heartbeat": "2026-12-14",
