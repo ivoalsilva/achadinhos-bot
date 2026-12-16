@@ -1,5 +1,46 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Jogo 6 Taças de Vidro Cristal Diamond Luxo (Âmbar Gold) - chega antes do Natal",
+      "preco": 57.9,
+      "antigo": 78.9,
+      "link": "https://meli.la/16E8QAB",
+      "desconto": 27,
+      "adicionadoEm": "2026-12-16T23:40:18.779Z"
+    },
+    {
+      "titulo": "Marinex Conjunto de Assadeiras Oval Opaline 3 Peças Branco",
+      "preco": 55,
+      "antigo": 80,
+      "link": "https://meli.la/2FS9MfX",
+      "desconto": 31,
+      "adicionadoEm": "2026-12-16T23:40:19.402Z"
+    },
+    {
+      "titulo": "Escorredor de Louça 2 Andares com Drenagem Automática 360° LARUNO (brinde escova)",
+      "preco": 99.9,
+      "antigo": 299.9,
+      "link": "https://meli.la/2YQskC8",
+      "desconto": 67,
+      "adicionadoEm": "2026-12-16T23:40:19.696Z"
+    },
+    {
+      "titulo": "Panquequeira Tramontina Turim Antiaderente 22cm Tapioca (Vermelha)",
+      "preco": 42.1,
+      "antigo": 99.9,
+      "link": "https://meli.la/227Q3Qc",
+      "desconto": 58,
+      "adicionadoEm": "2026-12-16T23:40:19.989Z"
+    },
+    {
+      "titulo": "Liquidificador Turbo Mondial 1100W L-1100 BI Preto/Inox",
+      "preco": 133.9,
+      "antigo": 266.9,
+      "link": "https://meli.la/1RafDnR",
+      "desconto": 50,
+      "adicionadoEm": "2026-12-16T23:40:20.291Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -54,7 +95,7 @@
     "2026-12-16 18:00",
     "2026-12-16 20:00"
   ],
-  "lastUpdateId": 558391407,
+  "lastUpdateId": 558391412,
   "heartbeat": "2026-12-16",
   "ultimoSlot": "2026-12-11 16:00"
 }
