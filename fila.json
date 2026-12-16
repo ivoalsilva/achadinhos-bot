@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Taça Gigante Acrílico 4,5L Goumet para Sobremesa, Festa e Eventos (entrega 26 a 27/dez)",
-      "preco": 39.85,
-      "antigo": 66.42,
-      "link": "https://meli.la/2kbJGb5",
-      "desconto": 40,
-      "adicionadoEm": "2026-12-16T15:50:19.406Z"
-    },
-    {
       "titulo": "Jogo de 30 Taças Espumante Acrílico Premium 170ml (entrega 22 a 26/dez)",
       "preco": 78,
       "antigo": 169,
@@ -42,10 +34,10 @@
     "https://meli.la/22TfYS",
     "https://meli.la/1fVsfkG",
     "https://meli.la/1wfGybG",
-    "https://meli.la/1DkpoMW"
+    "https://meli.la/1DkpoMW",
+    "https://meli.la/2kbJGb5"
   ],
   "slotsPostados": [
-    "2026-12-12 18:00",
     "2026-12-12 20:00",
     "2026-12-12 22:00",
     "2026-12-13 08:00",
@@ -74,7 +66,8 @@
     "2026-12-15 22:00",
     "2026-12-16 08:00",
     "2026-12-16 10:00",
-    "2026-12-16 12:00"
+    "2026-12-16 12:00",
+    "2026-12-16 14:00"
   ],
   "lastUpdateId": 558391407,
   "heartbeat": "2026-12-16",
