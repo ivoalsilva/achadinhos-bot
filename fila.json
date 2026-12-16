@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Copo Térmico Stanley Quencher Tumbler 1,18L (cor Pêssego)",
-      "preco": 169,
-      "antigo": 359,
-      "link": "https://meli.la/25vq1bQ",
-      "desconto": 53,
-      "adicionadoEm": "2026-12-16T15:52:25.854Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -28,10 +19,10 @@
     "https://meli.la/1wfGybG",
     "https://meli.la/1DkpoMW",
     "https://meli.la/2kbJGb5",
-    "https://meli.la/17LBeNY"
+    "https://meli.la/17LBeNY",
+    "https://meli.la/25vq1bQ"
   ],
   "slotsPostados": [
-    "2026-12-12 22:00",
     "2026-12-13 08:00",
     "2026-12-13 10:00",
     "2026-12-13 12:00",
@@ -60,7 +51,8 @@
     "2026-12-16 10:00",
     "2026-12-16 12:00",
     "2026-12-16 14:00",
-    "2026-12-16 16:00"
+    "2026-12-16 16:00",
+    "2026-12-16 18:00"
   ],
   "lastUpdateId": 558391407,
   "heartbeat": "2026-12-16",
