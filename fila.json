@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo de 30 Taças Espumante Acrílico Premium 170ml (entrega 22 a 26/dez)",
-      "preco": 78,
-      "antigo": 169,
-      "link": "https://meli.la/17LBeNY",
-      "desconto": 54,
-      "adicionadoEm": "2026-12-16T15:52:25.451Z"
-    },
-    {
       "titulo": "Copo Térmico Stanley Quencher Tumbler 1,18L (cor Pêssego)",
       "preco": 169,
       "antigo": 359,
@@ -35,10 +27,10 @@
     "https://meli.la/1fVsfkG",
     "https://meli.la/1wfGybG",
     "https://meli.la/1DkpoMW",
-    "https://meli.la/2kbJGb5"
+    "https://meli.la/2kbJGb5",
+    "https://meli.la/17LBeNY"
   ],
   "slotsPostados": [
-    "2026-12-12 20:00",
     "2026-12-12 22:00",
     "2026-12-13 08:00",
     "2026-12-13 10:00",
@@ -67,7 +59,8 @@
     "2026-12-16 08:00",
     "2026-12-16 10:00",
     "2026-12-16 12:00",
-    "2026-12-16 14:00"
+    "2026-12-16 14:00",
+    "2026-12-16 16:00"
   ],
   "lastUpdateId": 558391407,
   "heartbeat": "2026-12-16",
