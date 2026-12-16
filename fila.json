@@ -1,5 +1,14 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Taça Gigante Acrílico 4,5L Goumet para Sobremesa, Festa e Eventos (entrega 26 a 27/dez)",
+      "preco": 39.85,
+      "antigo": 66.42,
+      "link": "https://meli.la/2kbJGb5",
+      "desconto": 40,
+      "adicionadoEm": "2026-12-16T15:50:19.406Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -51,7 +60,7 @@
     "2026-12-16 10:00",
     "2026-12-16 12:00"
   ],
-  "lastUpdateId": 558391403,
+  "lastUpdateId": 558391404,
   "heartbeat": "2026-12-16",
   "ultimoSlot": "2026-12-11 16:00"
 }
