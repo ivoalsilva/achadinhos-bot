@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Marinex Conjunto de Assadeiras Oval Opaline 3 Peças Branco",
-      "preco": 55,
-      "antigo": 80,
-      "link": "https://meli.la/2FS9MfX",
-      "desconto": 31,
-      "adicionadoEm": "2026-12-16T23:40:19.402Z"
-    },
-    {
       "titulo": "Escorredor de Louça 2 Andares com Drenagem Automática 360° LARUNO (brinde escova)",
       "preco": 99.9,
       "antigo": 299.9,
@@ -54,10 +46,10 @@
     "https://meli.la/2kbJGb5",
     "https://meli.la/17LBeNY",
     "https://meli.la/25vq1bQ",
-    "https://meli.la/16E8QAB"
+    "https://meli.la/16E8QAB",
+    "https://meli.la/2FS9MfX"
   ],
   "slotsPostados": [
-    "2026-12-13 12:00",
     "2026-12-13 14:00",
     "2026-12-13 16:00",
     "2026-12-13 18:00",
@@ -86,7 +78,8 @@
     "2026-12-16 16:00",
     "2026-12-16 18:00",
     "2026-12-16 20:00",
-    "2026-12-16 22:00"
+    "2026-12-16 22:00",
+    "2026-12-17 08:00"
   ],
   "lastUpdateId": 558391412,
   "heartbeat": "2026-12-17",
