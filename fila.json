@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Liquidificador Turbo Mondial 1100W L-1100 BI Preto/Inox",
-      "preco": 133.9,
-      "antigo": 266.9,
-      "link": "https://meli.la/1RafDnR",
-      "desconto": 50,
-      "adicionadoEm": "2026-12-16T23:40:20.291Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -33,10 +24,10 @@
     "https://meli.la/16E8QAB",
     "https://meli.la/2FS9MfX",
     "https://meli.la/2YQskC8",
-    "https://meli.la/227Q3Qc"
+    "https://meli.la/227Q3Qc",
+    "https://meli.la/1RafDnR"
   ],
   "slotsPostados": [
-    "2026-12-13 18:00",
     "2026-12-13 20:00",
     "2026-12-13 22:00",
     "2026-12-14 08:00",
@@ -65,7 +56,8 @@
     "2026-12-16 22:00",
     "2026-12-17 08:00",
     "2026-12-17 10:00",
-    "2026-12-17 12:00"
+    "2026-12-17 12:00",
+    "2026-12-17 14:00"
   ],
   "lastUpdateId": 558391412,
   "heartbeat": "2026-12-17",
