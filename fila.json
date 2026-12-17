@@ -1,5 +1,54 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Kit Copo Whisky Vidro Giratório e Molde Bola Gelo Silicone",
+      "preco": 51.28,
+      "antigo": 78.9,
+      "link": "https://meli.la/1F9Ktb6",
+      "desconto": 35,
+      "adicionadoEm": "2026-12-17T22:30:30.695Z"
+    },
+    {
+      "titulo": "Jogo 6 Taças de Vinho Cristal Tinto 370ml Titanium Gastro",
+      "preco": 67.99,
+      "antigo": 129.99,
+      "link": "https://meli.la/15LFmgG",
+      "desconto": 48,
+      "adicionadoEm": "2026-12-17T22:30:31.259Z"
+    },
+    {
+      "titulo": "Sanduicheira e Grill Mondial Master Grill S-20 Inox 750W",
+      "preco": 95.51,
+      "antigo": 154.9,
+      "link": "https://meli.la/1s6o4Zk",
+      "desconto": 38,
+      "adicionadoEm": "2026-12-17T22:30:31.530Z"
+    },
+    {
+      "titulo": "Espremedor Premium Mondial 30W E-02 Preto",
+      "preco": 62.57,
+      "antigo": 104.9,
+      "link": "https://meli.la/1MXuX7r",
+      "desconto": 40,
+      "adicionadoEm": "2026-12-17T22:30:31.807Z"
+    },
+    {
+      "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2L 1400W Preta Elgin",
+      "preco": 266.29,
+      "antigo": 299,
+      "link": "https://meli.la/2qWgwWb",
+      "desconto": 11,
+      "adicionadoEm": "2026-12-17T22:30:32.084Z"
+    },
+    {
+      "titulo": "Micro-ondas Consul 23 Litros Função Marmita CMS23A",
+      "preco": 569.9,
+      "antigo": 789,
+      "link": "https://meli.la/1PcubV7",
+      "desconto": 28,
+      "adicionadoEm": "2026-12-17T22:30:32.358Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -59,7 +108,7 @@
     "2026-12-17 16:00",
     "2026-12-17 18:00"
   ],
-  "lastUpdateId": 558391412,
+  "lastUpdateId": 558391418,
   "heartbeat": "2026-12-17",
   "ultimoSlot": "2026-12-11 16:00"
 }
