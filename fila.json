@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Kit Copo Whisky Vidro Giratório e Molde Bola Gelo Silicone",
-      "preco": 51.28,
-      "antigo": 78.9,
-      "link": "https://meli.la/1F9Ktb6",
-      "desconto": 35,
-      "adicionadoEm": "2026-12-17T22:30:30.695Z"
-    },
-    {
       "titulo": "Jogo 6 Taças de Vinho Cristal Tinto 370ml Titanium Gastro",
       "preco": 67.99,
       "antigo": 129.99,
@@ -47,6 +39,14 @@
       "link": "https://meli.la/1PcubV7",
       "desconto": 28,
       "adicionadoEm": "2026-12-17T22:30:32.358Z"
+    },
+    {
+      "titulo": "Toalha de Mesa Natalina 1,40m x 1,40m Poliéster Poinsétia Natal",
+      "preco": 35.98,
+      "antigo": 53.12,
+      "link": "https://meli.la/2Bxu1dV",
+      "desconto": 32,
+      "adicionadoEm": "2026-12-17T23:00:33.243Z"
     }
   ],
   "historico": [
@@ -74,10 +74,10 @@
     "https://meli.la/2FS9MfX",
     "https://meli.la/2YQskC8",
     "https://meli.la/227Q3Qc",
-    "https://meli.la/1RafDnR"
+    "https://meli.la/1RafDnR",
+    "https://meli.la/1F9Ktb6"
   ],
   "slotsPostados": [
-    "2026-12-14 08:00",
     "2026-12-14 10:00",
     "2026-12-14 12:00",
     "2026-12-14 14:00",
@@ -106,9 +106,10 @@
     "2026-12-17 12:00",
     "2026-12-17 14:00",
     "2026-12-17 16:00",
-    "2026-12-17 18:00"
+    "2026-12-17 18:00",
+    "2026-12-17 20:00"
   ],
-  "lastUpdateId": 558391418,
+  "lastUpdateId": 558391419,
   "heartbeat": "2026-12-17",
   "ultimoSlot": "2026-12-11 16:00"
 }
