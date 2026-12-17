@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Panquequeira Tramontina Turim Antiaderente 22cm Tapioca (Vermelha)",
-      "preco": 42.1,
-      "antigo": 99.9,
-      "link": "https://meli.la/227Q3Qc",
-      "desconto": 58,
-      "adicionadoEm": "2026-12-16T23:40:19.989Z"
-    },
-    {
       "titulo": "Liquidificador Turbo Mondial 1100W L-1100 BI Preto/Inox",
       "preco": 133.9,
       "antigo": 266.9,
@@ -40,10 +32,10 @@
     "https://meli.la/25vq1bQ",
     "https://meli.la/16E8QAB",
     "https://meli.la/2FS9MfX",
-    "https://meli.la/2YQskC8"
+    "https://meli.la/2YQskC8",
+    "https://meli.la/227Q3Qc"
   ],
   "slotsPostados": [
-    "2026-12-13 16:00",
     "2026-12-13 18:00",
     "2026-12-13 20:00",
     "2026-12-13 22:00",
@@ -72,7 +64,8 @@
     "2026-12-16 20:00",
     "2026-12-16 22:00",
     "2026-12-17 08:00",
-    "2026-12-17 10:00"
+    "2026-12-17 10:00",
+    "2026-12-17 12:00"
   ],
   "lastUpdateId": 558391412,
   "heartbeat": "2026-12-17",
