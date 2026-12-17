@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo 6 Taças de Vidro Cristal Diamond Luxo (Âmbar Gold) - chega antes do Natal",
-      "preco": 57.9,
-      "antigo": 78.9,
-      "link": "https://meli.la/16E8QAB",
-      "desconto": 27,
-      "adicionadoEm": "2026-12-16T23:40:18.779Z"
-    },
-    {
       "titulo": "Marinex Conjunto de Assadeiras Oval Opaline 3 Peças Branco",
       "preco": 55,
       "antigo": 80,
@@ -61,10 +53,10 @@
     "https://meli.la/1DkpoMW",
     "https://meli.la/2kbJGb5",
     "https://meli.la/17LBeNY",
-    "https://meli.la/25vq1bQ"
+    "https://meli.la/25vq1bQ",
+    "https://meli.la/16E8QAB"
   ],
   "slotsPostados": [
-    "2026-12-13 10:00",
     "2026-12-13 12:00",
     "2026-12-13 14:00",
     "2026-12-13 16:00",
@@ -93,7 +85,8 @@
     "2026-12-16 14:00",
     "2026-12-16 16:00",
     "2026-12-16 18:00",
-    "2026-12-16 20:00"
+    "2026-12-16 20:00",
+    "2026-12-16 22:00"
   ],
   "lastUpdateId": 558391412,
   "heartbeat": "2026-12-16",
