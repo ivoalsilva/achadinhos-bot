@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Escorredor de Louça 2 Andares com Drenagem Automática 360° LARUNO (brinde escova)",
-      "preco": 99.9,
-      "antigo": 299.9,
-      "link": "https://meli.la/2YQskC8",
-      "desconto": 67,
-      "adicionadoEm": "2026-12-16T23:40:19.696Z"
-    },
-    {
       "titulo": "Panquequeira Tramontina Turim Antiaderente 22cm Tapioca (Vermelha)",
       "preco": 42.1,
       "antigo": 99.9,
@@ -47,10 +39,10 @@
     "https://meli.la/17LBeNY",
     "https://meli.la/25vq1bQ",
     "https://meli.la/16E8QAB",
-    "https://meli.la/2FS9MfX"
+    "https://meli.la/2FS9MfX",
+    "https://meli.la/2YQskC8"
   ],
   "slotsPostados": [
-    "2026-12-13 14:00",
     "2026-12-13 16:00",
     "2026-12-13 18:00",
     "2026-12-13 20:00",
@@ -79,7 +71,8 @@
     "2026-12-16 18:00",
     "2026-12-16 20:00",
     "2026-12-16 22:00",
-    "2026-12-17 08:00"
+    "2026-12-17 08:00",
+    "2026-12-17 10:00"
   ],
   "lastUpdateId": 558391412,
   "heartbeat": "2026-12-17",
