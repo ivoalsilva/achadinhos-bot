@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Espremedor Premium Mondial 30W E-02 Preto",
-      "preco": 62.57,
-      "antigo": 104.9,
-      "link": "https://meli.la/1MXuX7r",
-      "desconto": 40,
-      "adicionadoEm": "2026-12-17T22:30:31.807Z"
-    },
-    {
       "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2L 1400W Preta Elgin",
       "preco": 266.29,
       "antigo": 299,
@@ -61,10 +53,10 @@
     "https://meli.la/1RafDnR",
     "https://meli.la/1F9Ktb6",
     "https://meli.la/15LFmgG",
-    "https://meli.la/1s6o4Zk"
+    "https://meli.la/1s6o4Zk",
+    "https://meli.la/1MXuX7r"
   ],
   "slotsPostados": [
-    "2026-12-14 14:00",
     "2026-12-14 16:00",
     "2026-12-14 18:00",
     "2026-12-14 20:00",
@@ -93,7 +85,8 @@
     "2026-12-17 18:00",
     "2026-12-17 20:00",
     "2026-12-17 22:00",
-    "2026-12-18 08:00"
+    "2026-12-18 08:00",
+    "2026-12-18 10:00"
   ],
   "lastUpdateId": 558391419,
   "heartbeat": "2026-12-18",
