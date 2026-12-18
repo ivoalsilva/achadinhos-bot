@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2L 1400W Preta Elgin",
-      "preco": 266.29,
-      "antigo": 299,
-      "link": "https://meli.la/2qWgwWb",
-      "desconto": 11,
-      "adicionadoEm": "2026-12-17T22:30:32.084Z"
-    },
-    {
       "titulo": "Micro-ondas Consul 23 Litros Função Marmita CMS23A",
       "preco": 569.9,
       "antigo": 789,
@@ -54,10 +46,10 @@
     "https://meli.la/1F9Ktb6",
     "https://meli.la/15LFmgG",
     "https://meli.la/1s6o4Zk",
-    "https://meli.la/1MXuX7r"
+    "https://meli.la/1MXuX7r",
+    "https://meli.la/2qWgwWb"
   ],
   "slotsPostados": [
-    "2026-12-14 16:00",
     "2026-12-14 18:00",
     "2026-12-14 20:00",
     "2026-12-14 22:00",
@@ -86,7 +78,8 @@
     "2026-12-17 20:00",
     "2026-12-17 22:00",
     "2026-12-18 08:00",
-    "2026-12-18 10:00"
+    "2026-12-18 10:00",
+    "2026-12-18 12:00"
   ],
   "lastUpdateId": 558391419,
   "heartbeat": "2026-12-18",
