@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo 6 Taças de Vinho Cristal Tinto 370ml Titanium Gastro",
-      "preco": 67.99,
-      "antigo": 129.99,
-      "link": "https://meli.la/15LFmgG",
-      "desconto": 48,
-      "adicionadoEm": "2026-12-17T22:30:31.259Z"
-    },
-    {
       "titulo": "Sanduicheira e Grill Mondial Master Grill S-20 Inox 750W",
       "preco": 95.51,
       "antigo": 154.9,
@@ -75,10 +67,10 @@
     "https://meli.la/2YQskC8",
     "https://meli.la/227Q3Qc",
     "https://meli.la/1RafDnR",
-    "https://meli.la/1F9Ktb6"
+    "https://meli.la/1F9Ktb6",
+    "https://meli.la/15LFmgG"
   ],
   "slotsPostados": [
-    "2026-12-14 10:00",
     "2026-12-14 12:00",
     "2026-12-14 14:00",
     "2026-12-14 16:00",
@@ -107,7 +99,8 @@
     "2026-12-17 14:00",
     "2026-12-17 16:00",
     "2026-12-17 18:00",
-    "2026-12-17 20:00"
+    "2026-12-17 20:00",
+    "2026-12-17 22:00"
   ],
   "lastUpdateId": 558391419,
   "heartbeat": "2026-12-17",
