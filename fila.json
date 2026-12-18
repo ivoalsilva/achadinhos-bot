@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Toalha de Mesa Natalina 1,40m x 1,40m Poliéster Poinsétia Natal",
-      "preco": 35.98,
-      "antigo": 53.12,
-      "link": "https://meli.la/2Bxu1dV",
-      "desconto": 32,
-      "adicionadoEm": "2026-12-17T23:00:33.243Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -40,10 +31,10 @@
     "https://meli.la/1s6o4Zk",
     "https://meli.la/1MXuX7r",
     "https://meli.la/2qWgwWb",
-    "https://meli.la/1PcubV7"
+    "https://meli.la/1PcubV7",
+    "https://meli.la/2Bxu1dV"
   ],
   "slotsPostados": [
-    "2026-12-14 20:00",
     "2026-12-14 22:00",
     "2026-12-15 08:00",
     "2026-12-15 10:00",
@@ -72,7 +63,8 @@
     "2026-12-18 08:00",
     "2026-12-18 10:00",
     "2026-12-18 12:00",
-    "2026-12-18 14:00"
+    "2026-12-18 14:00",
+    "2026-12-18 16:00"
   ],
   "lastUpdateId": 558391419,
   "heartbeat": "2026-12-18",
