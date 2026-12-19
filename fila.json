@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Mini Mixer Elétrico Recarregável USB 3 Velocidades Espumador de Leite Inox",
-      "preco": 21.99,
-      "antigo": 69.99,
-      "link": "https://meli.la/1zckrxa",
-      "desconto": 69,
-      "adicionadoEm": "2026-12-19T18:10:31.487Z"
-    },
-    {
       "titulo": "Panela de Arroz Fast Rice 5 Premium Mondial NPE-08-5X Preta",
       "preco": 142.61,
       "antigo": 244.9,
@@ -107,10 +99,10 @@
     "https://meli.la/1PcubV7",
     "https://meli.la/2Bxu1dV",
     "https://meli.la/2Qm3zwa",
-    "https://meli.la/23DeZBq"
+    "https://meli.la/23DeZBq",
+    "https://meli.la/1zckrxa"
   ],
   "slotsPostados": [
-    "2026-12-16 08:00",
     "2026-12-16 10:00",
     "2026-12-16 12:00",
     "2026-12-16 14:00",
@@ -139,7 +131,8 @@
     "2026-12-19 12:00",
     "2026-12-19 14:00",
     "2026-12-19 16:00",
-    "2026-12-19 18:00"
+    "2026-12-19 18:00",
+    "2026-12-19 20:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-19",
