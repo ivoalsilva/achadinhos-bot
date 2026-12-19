@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Toalha de Mesa 6 Lugares Natalina Retangular Luxo Mesa Posta Xadrez Vermelho",
-      "preco": 47.95,
-      "antigo": 78.9,
-      "link": "https://meli.la/2Qm3zwa",
-      "desconto": 39,
-      "adicionadoEm": "2026-12-19T18:10:30.595Z"
-    },
-    {
       "titulo": "Extrator de Sucos E-10 Turbo Premium 250W Preto e Inox Mondial",
       "preco": 156.66,
       "antigo": 302.9,
@@ -121,10 +113,10 @@
     "https://meli.la/1MXuX7r",
     "https://meli.la/2qWgwWb",
     "https://meli.la/1PcubV7",
-    "https://meli.la/2Bxu1dV"
+    "https://meli.la/2Bxu1dV",
+    "https://meli.la/2Qm3zwa"
   ],
   "slotsPostados": [
-    "2026-12-15 20:00",
     "2026-12-15 22:00",
     "2026-12-16 08:00",
     "2026-12-16 10:00",
@@ -153,7 +145,8 @@
     "2026-12-19 08:00",
     "2026-12-19 10:00",
     "2026-12-19 12:00",
-    "2026-12-19 14:00"
+    "2026-12-19 14:00",
+    "2026-12-19 16:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-19",
