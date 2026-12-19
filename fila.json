@@ -1,5 +1,46 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Toalha de Mesa 6 Lugares Natalina Retangular Luxo Mesa Posta Xadrez Vermelho",
+      "preco": 47.95,
+      "antigo": 78.9,
+      "link": "https://meli.la/2Qm3zwa",
+      "desconto": 39,
+      "adicionadoEm": "2026-12-19T18:10:30.595Z"
+    },
+    {
+      "titulo": "Extrator de Sucos E-10 Turbo Premium 250W Preto e Inox Mondial",
+      "preco": 156.66,
+      "antigo": 302.9,
+      "link": "https://meli.la/23DeZBq",
+      "desconto": 48,
+      "adicionadoEm": "2026-12-19T18:10:31.209Z"
+    },
+    {
+      "titulo": "Mini Mixer Elétrico Recarregável USB 3 Velocidades Espumador de Leite Inox",
+      "preco": 21.99,
+      "antigo": 69.99,
+      "link": "https://meli.la/1zckrxa",
+      "desconto": 69,
+      "adicionadoEm": "2026-12-19T18:10:31.487Z"
+    },
+    {
+      "titulo": "Panela de Arroz Fast Rice 5 Premium Mondial NPE-08-5X Preta",
+      "preco": 142.61,
+      "antigo": 244.9,
+      "link": "https://meli.la/2NWjUSw",
+      "desconto": 42,
+      "adicionadoEm": "2026-12-19T18:10:31.746Z"
+    },
+    {
+      "titulo": "Caixa Térmica Cooler com Alça Praia Pesca Camping Azul Termolar",
+      "preco": 73.9,
+      "antigo": 88.9,
+      "link": "https://meli.la/27syqvW",
+      "desconto": 17,
+      "adicionadoEm": "2026-12-19T18:10:32.041Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -66,7 +107,7 @@
     "2026-12-19 12:00",
     "2026-12-19 14:00"
   ],
-  "lastUpdateId": 558391419,
+  "lastUpdateId": 558391424,
   "heartbeat": "2026-12-19",
   "ultimoSlot": "2026-12-11 16:00"
 }
