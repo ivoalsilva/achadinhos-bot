@@ -39,6 +39,54 @@
       "link": "https://meli.la/27syqvW",
       "desconto": 17,
       "adicionadoEm": "2026-12-19T18:10:32.041Z"
+    },
+    {
+      "titulo": "Faqueiro Tramontina Búzios Aço Inox com Detalhe 24 Peças",
+      "preco": 77.38,
+      "antigo": 108.99,
+      "link": "https://meli.la/2jagQp2",
+      "desconto": 29,
+      "adicionadoEm": "2026-12-19T18:20:24.975Z"
+    },
+    {
+      "titulo": "Kit 12 Potes Plástico 800ml com Trava Lateral Transparente Marmita Mr. Ogro",
+      "preco": 34.99,
+      "antigo": 48.9,
+      "link": "https://meli.la/1rCMw3V",
+      "desconto": 28,
+      "adicionadoEm": "2026-12-19T18:20:25.570Z"
+    },
+    {
+      "titulo": "Panela de Pressão Fast Antiaderente 4,5L Baunilha Nacional",
+      "preco": 139.9,
+      "antigo": 229.9,
+      "link": "https://meli.la/2JoD1ip",
+      "desconto": 39,
+      "adicionadoEm": "2026-12-19T18:20:25.849Z"
+    },
+    {
+      "titulo": "Sanduicheira Grill Elétrico Antiaderente Goo&Go 750W Preto",
+      "preco": 59.99,
+      "antigo": 69.9,
+      "link": "https://meli.la/141VfxV",
+      "desconto": 14,
+      "adicionadoEm": "2026-12-19T18:20:26.143Z"
+    },
+    {
+      "titulo": "Cooktop 4 Bocas Atlas Agile Up Mesa Vidro Mega Chama Bivolt",
+      "preco": 367.9,
+      "antigo": 483.25,
+      "link": "https://meli.la/1nVTboP",
+      "desconto": 24,
+      "adicionadoEm": "2026-12-19T18:20:26.453Z"
+    },
+    {
+      "titulo": "Garrafa Térmica 1 Litro com Termômetro Digital Bebidas Quentes e Frias Gorillaz",
+      "preco": 49.9,
+      "antigo": 78,
+      "link": "https://meli.la/1WDJvmY",
+      "desconto": 36,
+      "adicionadoEm": "2026-12-19T18:20:26.754Z"
     }
   ],
   "historico": [
@@ -107,7 +155,7 @@
     "2026-12-19 12:00",
     "2026-12-19 14:00"
   ],
-  "lastUpdateId": 558391424,
+  "lastUpdateId": 558391430,
   "heartbeat": "2026-12-19",
   "ultimoSlot": "2026-12-11 16:00"
 }
