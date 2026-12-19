@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Extrator de Sucos E-10 Turbo Premium 250W Preto e Inox Mondial",
-      "preco": 156.66,
-      "antigo": 302.9,
-      "link": "https://meli.la/23DeZBq",
-      "desconto": 48,
-      "adicionadoEm": "2026-12-19T18:10:31.209Z"
-    },
-    {
       "titulo": "Mini Mixer Elétrico Recarregável USB 3 Velocidades Espumador de Leite Inox",
       "preco": 21.99,
       "antigo": 69.99,
@@ -114,10 +106,10 @@
     "https://meli.la/2qWgwWb",
     "https://meli.la/1PcubV7",
     "https://meli.la/2Bxu1dV",
-    "https://meli.la/2Qm3zwa"
+    "https://meli.la/2Qm3zwa",
+    "https://meli.la/23DeZBq"
   ],
   "slotsPostados": [
-    "2026-12-15 22:00",
     "2026-12-16 08:00",
     "2026-12-16 10:00",
     "2026-12-16 12:00",
@@ -146,7 +138,8 @@
     "2026-12-19 10:00",
     "2026-12-19 12:00",
     "2026-12-19 14:00",
-    "2026-12-19 16:00"
+    "2026-12-19 16:00",
+    "2026-12-19 18:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-19",
