@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Panela de Pressão Fast Antiaderente 4,5L Baunilha Nacional",
-      "preco": 139.9,
-      "antigo": 229.9,
-      "link": "https://meli.la/2JoD1ip",
-      "desconto": 39,
-      "adicionadoEm": "2026-12-19T18:20:25.849Z"
-    },
-    {
       "titulo": "Sanduicheira Grill Elétrico Antiaderente Goo&Go 750W Preto",
       "preco": 59.99,
       "antigo": 69.9,
@@ -72,10 +64,10 @@
     "https://meli.la/2NWjUSw",
     "https://meli.la/27syqvW",
     "https://meli.la/2jagQp2",
-    "https://meli.la/1rCMw3V"
+    "https://meli.la/1rCMw3V",
+    "https://meli.la/2JoD1ip"
   ],
   "slotsPostados": [
-    "2026-12-16 18:00",
     "2026-12-16 20:00",
     "2026-12-16 22:00",
     "2026-12-17 08:00",
@@ -104,7 +96,8 @@
     "2026-12-19 22:00",
     "2026-12-20 08:00",
     "2026-12-20 10:00",
-    "2026-12-20 12:00"
+    "2026-12-20 12:00",
+    "2026-12-20 14:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
