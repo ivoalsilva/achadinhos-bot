@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Faqueiro Tramontina Búzios Aço Inox com Detalhe 24 Peças",
-      "preco": 77.38,
-      "antigo": 108.99,
-      "link": "https://meli.la/2jagQp2",
-      "desconto": 29,
-      "adicionadoEm": "2026-12-19T18:20:24.975Z"
-    },
-    {
       "titulo": "Kit 12 Potes Plástico 800ml com Trava Lateral Transparente Marmita Mr. Ogro",
       "preco": 34.99,
       "antigo": 48.9,
@@ -86,10 +78,10 @@
     "https://meli.la/23DeZBq",
     "https://meli.la/1zckrxa",
     "https://meli.la/2NWjUSw",
-    "https://meli.la/27syqvW"
+    "https://meli.la/27syqvW",
+    "https://meli.la/2jagQp2"
   ],
   "slotsPostados": [
-    "2026-12-16 14:00",
     "2026-12-16 16:00",
     "2026-12-16 18:00",
     "2026-12-16 20:00",
@@ -118,7 +110,8 @@
     "2026-12-19 18:00",
     "2026-12-19 20:00",
     "2026-12-19 22:00",
-    "2026-12-20 08:00"
+    "2026-12-20 08:00",
+    "2026-12-20 10:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
