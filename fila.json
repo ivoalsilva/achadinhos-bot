@@ -1,14 +1,5 @@
 {
-  "fila": [
-    {
-      "titulo": "Garrafa Térmica 1 Litro com Termômetro Digital Bebidas Quentes e Frias Gorillaz",
-      "preco": 49.9,
-      "antigo": 78,
-      "link": "https://meli.la/1WDJvmY",
-      "desconto": 36,
-      "adicionadoEm": "2026-12-19T18:20:26.754Z"
-    }
-  ],
+  "fila": [],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -51,10 +42,10 @@
     "https://meli.la/1rCMw3V",
     "https://meli.la/2JoD1ip",
     "https://meli.la/141VfxV",
-    "https://meli.la/1nVTboP"
+    "https://meli.la/1nVTboP",
+    "https://meli.la/1WDJvmY"
   ],
   "slotsPostados": [
-    "2026-12-17 08:00",
     "2026-12-17 10:00",
     "2026-12-17 12:00",
     "2026-12-17 14:00",
@@ -83,7 +74,8 @@
     "2026-12-20 12:00",
     "2026-12-20 14:00",
     "2026-12-20 16:00",
-    "2026-12-20 18:00"
+    "2026-12-20 18:00",
+    "2026-12-20 20:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
