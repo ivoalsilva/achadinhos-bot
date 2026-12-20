@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Caixa Térmica Cooler com Alça Praia Pesca Camping Azul Termolar",
-      "preco": 73.9,
-      "antigo": 88.9,
-      "link": "https://meli.la/27syqvW",
-      "desconto": 17,
-      "adicionadoEm": "2026-12-19T18:10:32.041Z"
-    },
-    {
       "titulo": "Faqueiro Tramontina Búzios Aço Inox com Detalhe 24 Peças",
       "preco": 77.38,
       "antigo": 108.99,
@@ -93,10 +85,10 @@
     "https://meli.la/2Qm3zwa",
     "https://meli.la/23DeZBq",
     "https://meli.la/1zckrxa",
-    "https://meli.la/2NWjUSw"
+    "https://meli.la/2NWjUSw",
+    "https://meli.la/27syqvW"
   ],
   "slotsPostados": [
-    "2026-12-16 12:00",
     "2026-12-16 14:00",
     "2026-12-16 16:00",
     "2026-12-16 18:00",
@@ -125,7 +117,8 @@
     "2026-12-19 16:00",
     "2026-12-19 18:00",
     "2026-12-19 20:00",
-    "2026-12-19 22:00"
+    "2026-12-19 22:00",
+    "2026-12-20 08:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
