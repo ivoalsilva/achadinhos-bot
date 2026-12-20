@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Sanduicheira Grill Elétrico Antiaderente Goo&Go 750W Preto",
-      "preco": 59.99,
-      "antigo": 69.9,
-      "link": "https://meli.la/141VfxV",
-      "desconto": 14,
-      "adicionadoEm": "2026-12-19T18:20:26.143Z"
-    },
-    {
       "titulo": "Cooktop 4 Bocas Atlas Agile Up Mesa Vidro Mega Chama Bivolt",
       "preco": 367.9,
       "antigo": 483.25,
@@ -65,10 +57,10 @@
     "https://meli.la/27syqvW",
     "https://meli.la/2jagQp2",
     "https://meli.la/1rCMw3V",
-    "https://meli.la/2JoD1ip"
+    "https://meli.la/2JoD1ip",
+    "https://meli.la/141VfxV"
   ],
   "slotsPostados": [
-    "2026-12-16 20:00",
     "2026-12-16 22:00",
     "2026-12-17 08:00",
     "2026-12-17 10:00",
@@ -97,7 +89,8 @@
     "2026-12-20 08:00",
     "2026-12-20 10:00",
     "2026-12-20 12:00",
-    "2026-12-20 14:00"
+    "2026-12-20 14:00",
+    "2026-12-20 16:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
