@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Cooktop 4 Bocas Atlas Agile Up Mesa Vidro Mega Chama Bivolt",
-      "preco": 367.9,
-      "antigo": 483.25,
-      "link": "https://meli.la/1nVTboP",
-      "desconto": 24,
-      "adicionadoEm": "2026-12-19T18:20:26.453Z"
-    },
-    {
       "titulo": "Garrafa Térmica 1 Litro com Termômetro Digital Bebidas Quentes e Frias Gorillaz",
       "preco": 49.9,
       "antigo": 78,
@@ -58,10 +50,10 @@
     "https://meli.la/2jagQp2",
     "https://meli.la/1rCMw3V",
     "https://meli.la/2JoD1ip",
-    "https://meli.la/141VfxV"
+    "https://meli.la/141VfxV",
+    "https://meli.la/1nVTboP"
   ],
   "slotsPostados": [
-    "2026-12-16 22:00",
     "2026-12-17 08:00",
     "2026-12-17 10:00",
     "2026-12-17 12:00",
@@ -90,7 +82,8 @@
     "2026-12-20 10:00",
     "2026-12-20 12:00",
     "2026-12-20 14:00",
-    "2026-12-20 16:00"
+    "2026-12-20 16:00",
+    "2026-12-20 18:00"
   ],
   "lastUpdateId": 558391430,
   "heartbeat": "2026-12-20",
