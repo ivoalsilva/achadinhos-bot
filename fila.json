@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Garrafa Térmica Isolada a Vácuo 1200ml Água Gelada e Café Azul-marinho",
-      "preco": 51.99,
-      "antigo": 78.99,
-      "link": "https://meli.la/11RTLkr",
-      "desconto": 34,
-      "adicionadoEm": "2026-12-21T14:20:41.828Z"
-    },
-    {
       "titulo": "Bule Térmico 500ml Elegance Inox Soprano",
       "preco": 59.96,
       "antigo": 78.99,
@@ -165,10 +157,10 @@
     "https://meli.la/141VfxV",
     "https://meli.la/1nVTboP",
     "https://meli.la/1WDJvmY",
-    "https://meli.la/1MHEiQG"
+    "https://meli.la/1MHEiQG",
+    "https://meli.la/11RTLkr"
   ],
   "slotsPostados": [
-    "2026-12-17 18:00",
     "2026-12-17 20:00",
     "2026-12-17 22:00",
     "2026-12-18 08:00",
@@ -197,7 +189,8 @@
     "2026-12-20 22:00",
     "2026-12-21 08:00",
     "2026-12-21 10:00",
-    "2026-12-21 12:00"
+    "2026-12-21 12:00",
+    "2026-12-21 14:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-21",
