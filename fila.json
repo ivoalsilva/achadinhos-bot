@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo de Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Preto Granito",
-      "preco": 299,
-      "antigo": 759,
-      "link": "https://meli.la/2tfw6DX",
-      "desconto": 61,
-      "adicionadoEm": "2026-12-21T14:20:42.804Z"
-    },
-    {
       "titulo": "Panela de Pressão Quality House 4,2L Cerâmica Antiaderente Indução Granito",
       "preco": 160.02,
       "antigo": 349,
@@ -151,10 +143,10 @@
     "https://meli.la/1WDJvmY",
     "https://meli.la/1MHEiQG",
     "https://meli.la/11RTLkr",
-    "https://meli.la/2DsCDyD"
+    "https://meli.la/2DsCDyD",
+    "https://meli.la/2tfw6DX"
   ],
   "slotsPostados": [
-    "2026-12-17 22:00",
     "2026-12-18 08:00",
     "2026-12-18 10:00",
     "2026-12-18 12:00",
@@ -183,7 +175,8 @@
     "2026-12-21 10:00",
     "2026-12-21 12:00",
     "2026-12-21 14:00",
-    "2026-12-21 16:00"
+    "2026-12-21 16:00",
+    "2026-12-21 18:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-21",
