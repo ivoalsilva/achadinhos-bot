@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Leiteira Fervedor Antiaderente 1,5L Cerâmica Indução Creme Pítia",
-      "preco": 46.99,
-      "antigo": 129.99,
-      "link": "https://meli.la/2cxitWX",
-      "desconto": 64,
-      "adicionadoEm": "2026-12-21T14:20:44.756Z"
-    },
-    {
       "titulo": "Faca de Churrasco Cozinha Time Corinthians Oficial",
       "preco": 66.9,
       "antigo": 78.9,
@@ -116,10 +108,10 @@
     "https://meli.la/1LMKB6u",
     "https://meli.la/13UfbSQ",
     "https://meli.la/21wG5hn",
-    "https://meli.la/2gjJZje"
+    "https://meli.la/2gjJZje",
+    "https://meli.la/2cxitWX"
   ],
   "slotsPostados": [
-    "2026-12-18 16:00",
     "2026-12-18 18:00",
     "2026-12-18 20:00",
     "2026-12-18 22:00",
@@ -148,7 +140,8 @@
     "2026-12-21 20:00",
     "2026-12-21 22:00",
     "2026-12-22 08:00",
-    "2026-12-22 10:00"
+    "2026-12-22 10:00",
+    "2026-12-22 12:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-22",
