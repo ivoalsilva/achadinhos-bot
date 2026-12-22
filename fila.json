@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Garrafa Térmica Aço Inoxidável 316 1000ml Prateada Portátil",
-      "preco": 36,
-      "antigo": 48,
-      "link": "https://meli.la/13UfbSQ",
-      "desconto": 25,
-      "adicionadoEm": "2026-12-21T14:20:43.853Z"
-    },
-    {
       "titulo": "Kit 2 Assadeiras Refratárias Vidro Quadrada 1,8L e 900g",
       "preco": 39.9,
       "antigo": 78.9,
@@ -137,10 +129,10 @@
     "https://meli.la/11RTLkr",
     "https://meli.la/2DsCDyD",
     "https://meli.la/2tfw6DX",
-    "https://meli.la/1LMKB6u"
+    "https://meli.la/1LMKB6u",
+    "https://meli.la/13UfbSQ"
   ],
   "slotsPostados": [
-    "2026-12-18 10:00",
     "2026-12-18 12:00",
     "2026-12-18 14:00",
     "2026-12-18 16:00",
@@ -169,7 +161,8 @@
     "2026-12-21 14:00",
     "2026-12-21 16:00",
     "2026-12-21 18:00",
-    "2026-12-21 20:00"
+    "2026-12-21 20:00",
+    "2026-12-21 22:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-21",
