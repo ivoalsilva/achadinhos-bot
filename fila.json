@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Kit 2 Assadeiras Refratárias Vidro Quadrada 1,8L e 900g",
-      "preco": 39.9,
-      "antigo": 78.9,
-      "link": "https://meli.la/21wG5hn",
-      "desconto": 49,
-      "adicionadoEm": "2026-12-21T14:20:44.151Z"
-    },
-    {
       "titulo": "Jogo de Facas Tramontina Plenus Kit Conjunto Faca Cozinha Churrasco 4 Peças Preto",
       "preco": 38.5,
       "antigo": 43,
@@ -130,10 +122,10 @@
     "https://meli.la/2DsCDyD",
     "https://meli.la/2tfw6DX",
     "https://meli.la/1LMKB6u",
-    "https://meli.la/13UfbSQ"
+    "https://meli.la/13UfbSQ",
+    "https://meli.la/21wG5hn"
   ],
   "slotsPostados": [
-    "2026-12-18 12:00",
     "2026-12-18 14:00",
     "2026-12-18 16:00",
     "2026-12-18 18:00",
@@ -162,7 +154,8 @@
     "2026-12-21 16:00",
     "2026-12-21 18:00",
     "2026-12-21 20:00",
-    "2026-12-21 22:00"
+    "2026-12-21 22:00",
+    "2026-12-22 08:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-22",
