@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Jogo de Facas Tramontina Plenus Kit Conjunto Faca Cozinha Churrasco 4 Peças Preto",
-      "preco": 38.5,
-      "antigo": 43,
-      "link": "https://meli.la/2gjJZje",
-      "desconto": 10,
-      "adicionadoEm": "2026-12-21T14:20:44.454Z"
-    },
-    {
       "titulo": "Leiteira Fervedor Antiaderente 1,5L Cerâmica Indução Creme Pítia",
       "preco": 46.99,
       "antigo": 129.99,
@@ -123,10 +115,10 @@
     "https://meli.la/2tfw6DX",
     "https://meli.la/1LMKB6u",
     "https://meli.la/13UfbSQ",
-    "https://meli.la/21wG5hn"
+    "https://meli.la/21wG5hn",
+    "https://meli.la/2gjJZje"
   ],
   "slotsPostados": [
-    "2026-12-18 14:00",
     "2026-12-18 16:00",
     "2026-12-18 18:00",
     "2026-12-18 20:00",
@@ -155,7 +147,8 @@
     "2026-12-21 18:00",
     "2026-12-21 20:00",
     "2026-12-21 22:00",
-    "2026-12-22 08:00"
+    "2026-12-22 08:00",
+    "2026-12-22 10:00"
   ],
   "lastUpdateId": 558391446,
   "heartbeat": "2026-12-22",
