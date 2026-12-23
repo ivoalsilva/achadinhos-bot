@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Garrafa Térmica Modus 750ml Inox",
-      "preco": 69.9,
-      "antigo": 99,
-      "link": "https://meli.la/2TvKLHi",
-      "desconto": 29,
-      "adicionadoEm": "2026-12-23T14:50:48.711Z"
-    },
-    {
       "titulo": "Garrafa Térmica Atacama 2,5L Soprano",
       "preco": 41,
       "antigo": 49.9,
@@ -93,10 +85,10 @@
     "https://meli.la/2rEzVtG",
     "https://meli.la/2yD1xCN",
     "https://meli.la/19Lh8uq",
-    "https://meli.la/2fgjQJH"
+    "https://meli.la/2fgjQJH",
+    "https://meli.la/2TvKLHi"
   ],
   "slotsPostados": [
-    "2026-12-19 18:00",
     "2026-12-19 20:00",
     "2026-12-19 22:00",
     "2026-12-20 08:00",
@@ -125,7 +117,8 @@
     "2026-12-22 22:00",
     "2026-12-23 08:00",
     "2026-12-23 10:00",
-    "2026-12-23 12:00"
+    "2026-12-23 12:00",
+    "2026-12-23 14:00"
   ],
   "lastUpdateId": 558391452,
   "heartbeat": "2026-12-23",
