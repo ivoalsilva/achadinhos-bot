@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Garrafa Térmica Atacama 2,5L Soprano",
-      "preco": 41,
-      "antigo": 49.9,
-      "link": "https://meli.la/2K3V2yW",
-      "desconto": 18,
-      "adicionadoEm": "2026-12-23T14:50:49.013Z"
-    },
-    {
       "titulo": "Kit 3 Formas Pudim/Bolo 16, 18 e 20cm Alumínio",
       "preco": 39.19,
       "antigo": 53.9,
@@ -86,10 +78,10 @@
     "https://meli.la/2yD1xCN",
     "https://meli.la/19Lh8uq",
     "https://meli.la/2fgjQJH",
-    "https://meli.la/2TvKLHi"
+    "https://meli.la/2TvKLHi",
+    "https://meli.la/2K3V2yW"
   ],
   "slotsPostados": [
-    "2026-12-19 20:00",
     "2026-12-19 22:00",
     "2026-12-20 08:00",
     "2026-12-20 10:00",
@@ -118,7 +110,8 @@
     "2026-12-23 08:00",
     "2026-12-23 10:00",
     "2026-12-23 12:00",
-    "2026-12-23 14:00"
+    "2026-12-23 14:00",
+    "2026-12-23 16:00"
   ],
   "lastUpdateId": 558391452,
   "heartbeat": "2026-12-23",
