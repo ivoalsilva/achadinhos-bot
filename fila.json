@@ -1,14 +1,6 @@
 {
   "fila": [
     {
-      "titulo": "Tábua de Bambu Giratória 360° Petisqueira",
-      "preco": 29.99,
-      "antigo": 78.9,
-      "link": "https://meli.la/2fgjQJH",
-      "desconto": 62,
-      "adicionadoEm": "2026-12-23T14:50:47.856Z"
-    },
-    {
       "titulo": "Garrafa Térmica Modus 750ml Inox",
       "preco": 69.9,
       "antigo": 99,
@@ -100,10 +92,10 @@
     "https://meli.la/1XLd7LU",
     "https://meli.la/2rEzVtG",
     "https://meli.la/2yD1xCN",
-    "https://meli.la/19Lh8uq"
+    "https://meli.la/19Lh8uq",
+    "https://meli.la/2fgjQJH"
   ],
   "slotsPostados": [
-    "2026-12-19 16:00",
     "2026-12-19 18:00",
     "2026-12-19 20:00",
     "2026-12-19 22:00",
@@ -132,7 +124,8 @@
     "2026-12-22 20:00",
     "2026-12-22 22:00",
     "2026-12-23 08:00",
-    "2026-12-23 10:00"
+    "2026-12-23 10:00",
+    "2026-12-23 12:00"
   ],
   "lastUpdateId": 558391451,
   "heartbeat": "2026-12-23",
