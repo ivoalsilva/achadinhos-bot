@@ -1,5 +1,46 @@
 {
-  "fila": [],
+  "fila": [
+    {
+      "titulo": "Tábua de Bambu Giratória 360° Petisqueira",
+      "preco": 29.99,
+      "antigo": 78.9,
+      "link": "https://meli.la/2fgjQJH",
+      "desconto": 62,
+      "adicionadoEm": "2026-12-23T14:50:47.856Z"
+    },
+    {
+      "titulo": "Garrafa Térmica Modus 750ml Inox",
+      "preco": 69.9,
+      "antigo": 99,
+      "link": "https://meli.la/2TvKLHi",
+      "desconto": 29,
+      "adicionadoEm": "2026-12-23T14:50:48.711Z"
+    },
+    {
+      "titulo": "Garrafa Térmica Atacama 2,5L Soprano",
+      "preco": 41,
+      "antigo": 49.9,
+      "link": "https://meli.la/2K3V2yW",
+      "desconto": 18,
+      "adicionadoEm": "2026-12-23T14:50:49.013Z"
+    },
+    {
+      "titulo": "Kit 3 Formas Pudim/Bolo 16, 18 e 20cm Alumínio",
+      "preco": 39.19,
+      "antigo": 53.9,
+      "link": "https://meli.la/31hw9n7",
+      "desconto": 27,
+      "adicionadoEm": "2026-12-23T14:50:49.324Z"
+    },
+    {
+      "titulo": "Basic Whey 1kg Growth Supplements",
+      "preco": 69.99,
+      "antigo": 104.9,
+      "link": "https://meli.la/1oobDMi",
+      "desconto": 33,
+      "adicionadoEm": "2026-12-23T14:50:49.627Z"
+    }
+  ],
   "historico": [
     "https://meli.la/1KrSrBU",
     "https://meli.la/2jeatLh",
@@ -93,7 +134,7 @@
     "2026-12-23 08:00",
     "2026-12-23 10:00"
   ],
-  "lastUpdateId": 558391446,
+  "lastUpdateId": 558391451,
   "heartbeat": "2026-12-23",
   "ultimoSlot": "2026-12-11 16:00"
 }
